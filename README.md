@@ -9,6 +9,8 @@ Aplicativo Android nativo para controlar a validade de alimentos, produtos de li
 | **Tema** | Gestão de validade de suprimentos domésticos e controle de desperdício |
 | **Plataforma** | Android nativo, Java, Android Studio |
 
+**Vídeo de apresentação:** https://drive.google.com/file/d/1YciP3JJTLImQP9GiPEmiKiHxm2pZzLXv/view?usp=drivesdk
+
 ---
 
 ## 1. Objetivo
